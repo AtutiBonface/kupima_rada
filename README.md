@@ -1,0 +1,2 @@
+# kupima_rada
+sina 
